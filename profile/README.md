@@ -1,6 +1,6 @@
-<img src="logo.png" alt="bagsy.link logo" width="96" height="96">
+<p align="center"><img src="logo.png" alt="bagsy.link logo" width="96" height="96"></p>
 
-# bagsy.link
+<h1 align="center">bagsy.link</h1>
 
 Private groups for organising games.
 
